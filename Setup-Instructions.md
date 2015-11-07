@@ -65,11 +65,10 @@ If no one else is using SSH on your computer (and they would know if they are), 
 9. Click on the "Add Key" button
 
 ### Add User ID to Git
-Enter the following commands:
-<i>Make sure to type in your real information</i>
+Enter the following commands - make sure to change the values below for you (Your name can be false, but your email <b>MUST</b> be the same email address you used to sign up for GitHub):
 ```bash
-git config --global user.name "Your_name"
-git config --global user.email "Your_email"
+git config --global user.name "firstName lastName"
+git config --global user.email "your_email@example.com"
 ```
 ### Cloning our Git repository onto your computer
 1. If your Git Bash is not open, then open it...
