@@ -1,5 +1,8 @@
 # java-learning-club
-You are going to need to install several tools on your computer
+Just a reminder about web-safety: everything that goes up on this site - our code, our comments, absolutely everything... All of it can been seen by anyone in the whole wide world who has internet access. This means that you should not put personal information such as your address or phone number - where you go to school, etc...
+
+To participate, you are going to need to install several tools on your computer, so your parent, or someone else with administrator access will need to install a few things for you using the same account you use. These things are listed below with detailed instructions. Please follow them carefully.
+
 ## Git
 Git is a revision control system that will:
 * Keep track of every change we make
