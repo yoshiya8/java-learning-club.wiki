@@ -63,7 +63,13 @@ If no one else is using SSH on your computer (and they would know if they are), 
 7. Go back to your browser window where you were in step 4.
 8. Click in the text area labeled, "Key" and then press CTRL-v. This will paste the crazy mess into the text area - should look familiar to you.
 9. Click on the "Add Key" button
- 
+
+### Add User ID to Git
+Enter the following commands:
+<i>Make sure to type in your real information</i>
+```bash
+git config --global user.name "Your_name"
+git config --global user.email "Your_email"
 ### Cloning our Git repository onto your computer
 
 1. If your Git Bash is not open, then open it...
