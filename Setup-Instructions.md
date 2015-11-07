@@ -28,7 +28,7 @@ Eclipse is a tool that will allow us to edit, run, and even debug our programs -
 Installing Eclipse
 
 1. http://www.eclipse.org/downloads/
-2. Download Eclipse "IDE for Java Developers" - if you download the one for "Java *EE* Developers", it will work too, but it is much larger and is for web development (which we will not be getting into anytime soon).
+2. Download Eclipse "IDE for Java Developers" - if you download the one for "Java <b>EE</b> Developers", it will work too, but it is much larger and is for web development (which we will not be getting into anytime soon).
 3. Eclipse is never really "installed" on your computer. It comes in a ZIP file and just needs to be placed on your computer - so once the file is downloaded, open the ZIP file and drag the "Eclipse" folder onto your desktop.
 
 ## GitHub
@@ -41,7 +41,7 @@ If no one else is using SSH on your computer (and they would know if they are), 
 ### Creating yourself an SSH public/private key
 
 1. Run Git Bash - you may see the icon on your computer or you can search from the start menu. FYI if you want to paste content to Git Bash, just click the middle mouse button in the window (CTRL-v will not work)
-2. Inside Git Bash enter to following command... make sure to replace the example email address with the email address you used to sign up for GitHub *AND* press ENTER for all the questions it asks.
+2. Inside Git Bash enter to following command... make sure to replace the example email address with the email address you used to sign up for GitHub <b>AND</b> press ENTER for all the questions it asks.
 
 ```bash
  ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
