@@ -70,8 +70,8 @@ Enter the following commands:
 ```bash
 git config --global user.name "Your_name"
 git config --global user.email "Your_email"
-### Cloning our Git repository onto your computer
 ```
+### Cloning our Git repository onto your computer
 1. If your Git Bash is not open, then open it...
 2. Enter the following commands (the last command will ask you a scary question - just answer "yes"):
 
