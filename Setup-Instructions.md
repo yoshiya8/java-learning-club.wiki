@@ -41,7 +41,7 @@ If no one else is using SSH on your computer (and they would know if they are), 
 ### Creating yourself an SSH public/private key
 
 1. Run Git Bash - you may see the icon on your computer or you can search from the start menu. FYI if you want to paste content to Git Bash, just click the middle mouse button in the window (CTRL-v will not work)
-2. Inside Git Bash enter to following command... make sure to replace the fabricated email address with the email address you used to sign up for GitHub *AND* press ENTER for all the questions it asks.
+2. Inside Git Bash enter to following command... make sure to replace the example email address with the email address you used to sign up for GitHub *AND* press ENTER for all the questions it asks.
 
 ```bash
  ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
