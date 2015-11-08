@@ -82,4 +82,8 @@ git config --global user.email "your_email@example.com"
  cd ~/git
  git clone git@github.com:yoshiya8/java-learning-club.git
 ```
+##Look at the Documentation
+go to:
+
+https://github.com/yoshiya8/java-learning-club/wiki/Our-Documentation
  
