@@ -27,6 +27,7 @@ By the way, modulo is the way you can tell if a number is divisible by another..
 
 ## Your assignment
 Write a program that plays Fizz-Buzz to 100. Of course, your program is a computer, so there will be no mistakes.
+Save your program - in the future you may want to expand your program so that humans can play against the computer - and you can even put in the logic that will allow the computer to make mistakes (so that the human will not always lose).
 
 ## Level up - become a ninja
 Write a function that prints the Fizz-Buzz result for a single number - call this function from a loop to play the game.
